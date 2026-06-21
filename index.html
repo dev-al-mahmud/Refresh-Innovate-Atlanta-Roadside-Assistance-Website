@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JIB Roadside Assistance | Atlanta's 45-Minute On-Demand App</title>
+    <meta name="description" content="JIB is Atlanta's 45-minute on-demand roadside assistance app. Get towing, jump starts, flat tire assistance, and lockout service fast. No membership required. Download the app or request service online.">
+    
+    <!-- Search Engine Optimization -->
+    <meta name="keywords" content="Roadside Assistance Atlanta, Tow Truck Atlanta, Jump Start Atlanta, Flat Tire Assistance Atlanta, Lockout Service Atlanta, Atlanta Towing App, On-Demand Roadside">
+    <meta name="author" content="JIB Roadside Assistance">
+    <meta property="og:title" content="JIB Roadside Assistance | Atlanta's 45-Minute On-Demand App">
+    <meta property="og:description" content="Fast, safe, and transparent roadside assistance in Atlanta. No membership required. Pay only when service is complete.">
+    <meta property="og:image" content="https://i.postimg.cc/4Ncb42ZR/Banner-1-Jpg.jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- Font and Style Integration -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #000000;
+            --gray: #AAAAAA;
+            --red: #FF0000;
+            --green: #009345;
+            --light-gray: #F6F6F6;
+            --white: #FFFFFF;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Ethnocentric', 'Arial', sans-serif;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        header {
+            background-color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-family: 'Ethnocentric', sans-serif;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--black);
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--red);
+        }
+
+        .btn-nav {
+            background-color: var(--green);
+            color: var(--white);
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-nav:hover {
+            background-color: #007a37;
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background-color: var(--light-gray);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 36px;
+            color: var(--black);
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: var(--green);
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        .hero-banner {
+            max-width: 100%;
+            height: auto;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            background-color: #333;
+        }
+
+        .cta-btn.red {
+            background-color: var(--red);
+        }
+
+        .cta-btn.red:hover {
+            background-color: #cc0000;
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 60px 0;
+            background-color: var(--black);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .video-section h2 {
+            color: var(--white);
+            margin-bottom: 30px;
+        }
+
+        .video-container {
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Trust Section */
+        .trust-section {
+            padding: 60px 0;
+            background-color: var(--white);
+            text-align: center;
+        }
+
+        .trust-section h2 {
+            color: var(--black);
+        }
+
+        /* How It Works Section */
+        .how-it-works {
+            padding: 60px 0;
+            background-color: var(--light-gray);
+            text-align: center;
+        }
+
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 200px;
+            max-width: 250px;
+        }
+
+        .step h3 {
+            color: var(--green);
+            font-size: 20px;
+        }
+
+        /* Lead Gen Form Section */
+        .lead-gen-section {
+            padding: 60px 0;
+            background-color: var(--white);
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--light-gray);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .form-container h2 {
+            color: var(--black);
+            margin-bottom: 10px;
+        }
+
+        .form-container p {
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: var(--black);
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--gray);
+            border-radius: 5px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: var(--green);
+            color: var(--white);
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #007a37;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 60px 0;
+            background-color: var(--white);
+            text-align: center;
+        }
+
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: var(--light-gray);
+            padding: 30px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 200px;
+            max-width: 300px;
+            transition: transform 0.3s ease;
+            border-top: 5px solid var(--red);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            color: var(--black);
+        }
+
+        /* Provider Section */
+        .provider-section {
+            padding: 60px 0;
+            background-color: var(--black);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .provider-section h2 {
+            color: var(--white);
+        }
+
+        .provider-section .cta-btn {
+            background-color: var(--red);
+            margin-top: 20px;
+        }
+
+        /* Sticky Mobile CTA */
+        .sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--white);
+            padding: 10px;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+            z-index: 999;
+            text-align: center;
+        }
+
+        .sticky-cta a {
+            display: block;
+            background-color: var(--green);
+            color: var(--white);
+            padding: 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 28px;
+            }
+
+            .steps {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .sticky-cta {
+                display: block;
+            }
+            
+            body {
+                padding-bottom: 70px; /* Space for sticky CTA */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container navbar">
+            <div class="logo" ><img style=" width: 150px; height: 60px;" src="https://www.jibroadsideassistance.com/wp-content/uploads/2025/12/cropped-JIB-LOGO.png"></div>
+            <nav class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#provider">Become a Provider</a>
+                <a href="#lead-form" class="btn-nav">Request Service</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Atlanta's 45-Minute On-Demand <span>Roadside Assistance</span> App</h1>
+            <p>Stranded on the road? JIB connects you with verified local providers in Atlanta for fast, transparent, and membership-free service. Pay only when the job is done.</p>
+            <img src="https://i.postimg.cc/4Ncb42ZR/Banner-1-Jpg.jpg" alt="JIB Roadside Assistance Atlanta App Banner" class="hero-banner">
+            <div class="cta-buttons">
+                <a href="#" class="cta-btn">Download on the App Store</a>
+                <a href="#" class="cta-btn red">Get it on Google Play</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2>Experience the Future of Roadside Assistance</h2>
+            <div class="video-container">
+                <div style="position:relative; width:100%; height:0px; padding-bottom:177.778%"><iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/n7x5x3?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="container">
+            <h2>Why Atlanta Trusts JIB</h2>
+            <p>We prioritize your safety and time. Our technology-driven customer experience ensures you get back on the road quickly without the burden of monthly subscriptions. Enjoy real-time tracking, verified local providers, and transparent pricing designed for your peace of mind.</p>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2>How JIB Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <h3>1. Request Service</h3>
+                    <p>Open the app, select your service needed, and drop your location pin. It takes less than a minute.</p>
+                </div>
+                <div class="step">
+                    <h3>2. Get Matched</h3>
+                    <p>We instantly connect you with the closest and most qualified local roadside technician in Atlanta.</p>
+                </div>
+                <div class="step">
+                    <h3>3. Track Provider</h3>
+                    <p>Watch your provider approach your location in real-time, just like a modern mobility platform.</p>
+                </div>
+                <div class="step">
+                    <h3>4. Get Back on the Road</h3>
+                    <p>Service is completed safely and transparently. Pay securely through the app only when the job is done.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2>Our Core Services</h2>
+            <p>JIB offers comprehensive roadside assistance Atlanta drivers can rely on, anywhere in the metro area.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Towing</h3>
+                    <p>Professional tow truck Atlanta services for accidents, breakdowns, or vehicle relocation.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Battery Jump Start</h3>
+                    <p>Fast jump start Atlanta service to get your dead battery running in minutes.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Flat Tire Assistance</h3>
+                    <p>Quick flat tire assistance Atlanta experts to change your tire or provide a patch.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Lockout Service</h3>
+                    <p>Locked out of your car? Our lockout service Atlanta technicians use non-destructive entry.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Fuel Delivery</h3>
+                    <p>Out of gas? We deliver fuel directly to your stranded location so you can reach the nearest station.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Generation Form Section -->
+    <section class="lead-gen-section" id="lead-form">
+        <div class="container">
+            <div class="form-container">
+                <h2>Request Service Now</h2>
+                <p>Prefer to request service via web? Fill out the form below and our dispatch will connect you with a provider immediately.</p>
+                <form action="submit-request.php" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(404) 555-0123" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Current Location / Address</label>
+                        <input type="text" id="location" name="location" placeholder="Enter your nearest cross street or address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service_type">Service Required</label>
+                        <select id="service_type" name="service_type" required>
+                            <option value="towing">Towing</option>
+                            <option value="jump_start">Battery Jump Start</option>
+                            <option value="flat_tire">Flat Tire Assistance</option>
+                            <option value="lockout">Lockout Service</option>
+                            <option value="fuel">Fuel Delivery</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Dispatch Help Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Provider Recruitment Section -->
+    <section class="provider-section" id="provider">
+        <div class="container">
+            <h2>Are You a Roadside Service Provider?</h2>
+            <p>Join Atlanta's fastest-growing roadside network. Maximize your earnings opportunities, set your own schedule, and receive consistent service requests through our technology-driven platform. We are looking for tow operators, mobile mechanics, and independent technicians.</p>
+            <a href="#" class="cta-btn">Become a Provider</a>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="sticky-cta">
+        <a href="#lead-form">Request Help Now</a>
+    </div>
+
+</body>
+</html>
